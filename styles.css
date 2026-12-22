@@ -12,3 +12,32 @@
 #experience .role p, #experience .role li { font-size:13px; line-height:1.65; }
 #experience .role ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:28px; row-gap:4px; margin-top:12px; }
 @media (max-width:760px) { #experience .experience-layout { width:min(100% - 36px,600px); grid-template-columns:1fr; gap:12px; } #experience .role { grid-template-columns:1fr; gap:6px; } #experience .role ul { grid-template-columns:1fr; } }
+
+
+/* FINAL EXPERIENCE WIDTH FIX: use one full-width content column */
+#experience.section { display: block !important; }
+#experience .experience-layout {
+  display: block !important;
+  width: min(1120px, calc(100% - 48px)) !important;
+  max-width: 1120px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+#experience .section-kicker { margin-bottom: 18px; }
+#experience .section-content { display: block !important; width: 100% !important; max-width: none !important; min-width: 0 !important; }
+#experience .role {
+  display: grid !important;
+  grid-template-columns: minmax(165px, 190px) minmax(0, 1fr) !important;
+  width: 100% !important;
+  gap: 32px !important;
+  align-items: start !important;
+}
+#experience .role > div:last-child { min-width: 0 !important; width: 100% !important; }
+#experience .role h3 { font-size: 19px; line-height: 1.35; }
+#experience .role p, #experience .role li { font-size: 14px; line-height: 1.65; }
+#experience .role ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 30px; }
+@media (max-width: 760px) {
+  #experience .experience-layout { width: min(100% - 36px, 600px) !important; }
+  #experience .role { grid-template-columns: 1fr !important; gap: 6px !important; }
+  #experience .role ul { grid-template-columns: 1fr; }
+}
