@@ -41,3 +41,127 @@
   #experience .role { grid-template-columns: 1fr !important; gap: 6px !important; }
   #experience .role ul { grid-template-columns: 1fr; }
 }
+
+
+/* Portfolio visual refinement: warm ivory, deep ink and refined teal */
+:root {
+  --navy: #14283f;
+  --navy2: #203d57;
+  --ink: #203247;
+  --muted: #647487;
+  --line: #dce5e8;
+  --paper: #fbfcfa;
+  --mint: #c8e9dc;
+}
+body { background: var(--paper); color: var(--ink); }
+.topbar { background: rgba(255,255,255,.96); border-bottom-color: #e6eceb; }
+.eyebrow, .section-kicker { color: #438d79; }
+h1 em, h2 em { color: #438d79; }
+.tinted { background: #f0f6f4; }
+.metrics-band, .contact-section { background: #14283f; }
+.metrics strong { color: #c8e9dc; }
+.portrait-ring { background: linear-gradient(145deg,#d9eee7,#e9eff1); }
+.portrait-note { border-left-color: #4b9b83; }
+.button.primary, .primary { background: #14283f; }
+.button.primary:hover, .primary:hover { background: #244761; }
+.skill-grid > div {
+  background: #fff;
+  border: 1px solid #e4ece9;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(20,40,63,.035);
+}
+.skill-grid b, .award b { color: #347e6a; }
+.contact-section h2 em { color: #c8e9dc; }
+.contact-details span { color: #78bda5; }
+
+/* Education: full-width two-column section with readable qualification cards */
+.education-section {
+  background: #f0f6f4;
+  padding: 92px 0 88px;
+}
+.education-layout {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 35px;
+  align-items: start;
+}
+.education-content { min-width: 0; width: 100%; }
+.education-content h2 {
+  font-size: 43px;
+  margin: 0 0 32px;
+}
+.education-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  width: 100%;
+}
+.education-card {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #e1eae6;
+  border-top: 3px solid #579a83;
+  border-radius: 8px;
+  padding: 25px 26px 24px;
+  box-shadow: 0 10px 28px rgba(20,40,63,.045);
+}
+.education-period {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #438d79;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+.education-card h3 {
+  font: 700 19px/1.35 Manrope, Arial, sans-serif;
+  color: var(--navy);
+  margin: 0 0 5px;
+  overflow-wrap: normal;
+}
+.education-card .education-specialism {
+  color: #607184;
+  font-size: 13px;
+  margin: 0 0 17px;
+}
+.education-card .education-institution {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 3px;
+}
+.education-card .education-location {
+  color: #778697;
+  font-size: 12px;
+  margin: 0 0 12px;
+}
+.education-card .education-note {
+  border-top: 1px solid #e8efec;
+  padding-top: 12px;
+  margin: 12px 0 0;
+  color: #647487;
+  font-size: 12px;
+  line-height: 1.65;
+}
+.education-section .award {
+  border-top: 1px solid #dce7e2;
+  margin-top: 26px;
+  padding-top: 20px;
+}
+.education-section .award p,
+.education-section .languages {
+  font-size: 12px;
+  line-height: 1.7;
+}
+.education-section .languages { margin-top: 16px; }
+@media (max-width: 760px) {
+  .education-section { padding: 65px 0; }
+  .education-layout {
+    width: min(100% - 36px, 600px);
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .education-content h2 { font-size: 36px; margin-bottom: 24px; }
+  .education-row { grid-template-columns: 1fr; gap: 14px; }
+  .education-card { padding: 22px; }
+}
