@@ -165,3 +165,30 @@ h1 em, h2 em { color: #438d79; }
   .education-row { grid-template-columns: 1fr; gap: 14px; }
   .education-card { padding: 22px; }
 }
+
+
+/* Customer Success case study card */
+.case-studies-section { padding-top: 88px; padding-bottom: 88px; }
+.case-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(230px, .75fr);
+  gap: 34px;
+  background: #fff;
+  border: 1px solid #e1eae6;
+  border-radius: 10px;
+  padding: 34px;
+  box-shadow: 0 12px 32px rgba(20,40,63,.045);
+}
+.case-tag { color: #438d79; font-size: 10px; font-weight: 700; letter-spacing: 1.4px; margin: 0 0 13px; }
+.case-card h3 { color: var(--navy); font: 700 25px/1.3 Manrope,Arial,sans-serif; margin: 0 0 14px; letter-spacing: -.7px; }
+.case-card-copy > p:not(.case-tag) { color: #637487; font-size: 13px; line-height: 1.75; margin: 0 0 22px; }
+.case-card .button { margin-top: 2px; }
+.case-card-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-content: center; }
+.case-card-metrics div { background: #f0f6f4; border-radius: 7px; padding: 17px 15px; display: flex; flex-direction: column; }
+.case-card-metrics strong { color: #347e6a; font: 700 25px Manrope,Arial,sans-serif; letter-spacing: -.7px; }
+.case-card-metrics span { color: #647487; font-size: 10px; margin-top: 3px; }
+@media (max-width: 760px) {
+  .case-card { grid-template-columns: 1fr; padding: 23px; gap: 24px; }
+  .case-card h3 { font-size: 22px; }
+  .case-card-metrics { grid-template-columns: 1fr 1fr; }
+}
